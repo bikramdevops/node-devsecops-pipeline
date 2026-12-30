@@ -9,6 +9,7 @@
     "test": "jest --coverage",
     "lint": "eslint src tests",
     "format": "prettier --write ."
+    "security:audit": "npm audit --audit-level=high"
   },
   "jest": {
     "testEnvironment": "node",
